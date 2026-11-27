@@ -1,0 +1,3 @@
+# Keep the verified consensus pair byte-identical on checkout.
+/config.yaml text eol=lf
+/genesis.ssz binary

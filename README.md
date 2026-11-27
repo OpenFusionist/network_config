@@ -4,12 +4,14 @@ This repository is primarily a resource for developers.
 
 ## Genesis information
 
+The proposed beacon genesis is December 2, 2026 at 06:00 UTC (14:00 Hong Kong time). The new `genesis.ssz` is anchored at execution block 7,155,515. The recovery fork activates at 7,155,516. This upgrade requires no changes to `genesis.json`. See the [candidate checksums](./CHANGELOG.md).
+
 ```yaml
-genesis_time: 1709532000
-genesis_validators_root: 0x6e1583608783377f139b7bac661aff7d5cca656af16ac34f9d0eda27dbf1316c
-genesis_validators_count: 33000
-genesis_active_validators_count: 33000
-genesis_fork_version: 0x10000001
+genesis_time: 1796191200
+genesis_validators_root: 0xd1f0cd98a9384820e81c7179759a406ba91ff92cd6258aa60579507101a7773b
+genesis_validators_count: 515
+genesis_active_validators_count: 515
+genesis_fork_version: 0xef264800
 deposit_contract: 0xace0000000000000000000000000000000000ace
 ```
 
@@ -33,12 +35,7 @@ enode://fc56df1424e7d50c4b1d8ce45dce1fc34644a0c85b410d5598c6e792480fae9bd6088abb
 16Uiu2HAmPjJZj7gQEtvkiWxevMkE2JDbDZpYVRZKnZ19PELcVJUX
 ```
 
-- ENR
-```
-enr:-Ma4QHdL-0PeoJBM0Sbykm7hKjJM7uaxlmLzmnOxxTvybcUKR2CoZhqWzYPH4kL5vkkpr77cgSY1d56LOT24623vlZaCAaeHYXR0bmV0c4j__________4RldGgykLLsBBZQAAAB__________-CaWSCdjSCaXCEmDVS1IRxdWljgiMpiXNlY3AyNTZrMaECEqiFl_JbDNpfZNPMLYzpWf0XoX9N4zvWIwZXvx_4-dSIc3luY25ldHMPg3RjcIIjKIN1ZHCCIyg
-enr:-MK4QNGrzIvpYcTqD4gjltgIJUyYjkc3POlyGAhVconi08fUMEdooxbIxpQaERuUGxPpG4YbNRm5ORXeK-uuTOKMOgGGAY4MsJdbh2F0dG5ldHOIAAAAYAAAAACEZXRoMpCy7AQWUAAAAf__________gmlkgnY0gmlwhIrJnzyJc2VjcDI1NmsxoQO9qJEgZwPlM48KvXc5IN2gjCeXpjU-AI8aFa_hAiGAuYhzeW5jbmV0cwCDdGNwgjLIg3VkcIIu4A
-enr:-MK4QPosWQfluWCCGGe2GIdBBCP8RmjAYdbPOX9kw1Uzuy-xeJMhEOI7CPxlR0qu2S1omal6_lKff12fpuWcwXaJcoCGAY4MtFdBh2F0dG5ldHOIAAAABgAAAACEZXRoMpCy7AQWUAAAAf__________gmlkgnY0gmlwhEFt4gGJc2VjcDI1NmsxoQOki3l8IAnD0LYrbdieyHOF9X7TgLGiTQsTUGCgmS8uUIhzeW5jbmV0cwCDdGNwgjLIg3VkcIIu4A
-```
+- ENR (pending update)
 
 - Static address
 ```
@@ -47,7 +44,7 @@ enr:-MK4QPosWQfluWCCGGe2GIdBBCP8RmjAYdbPOX9kw1Uzuy-xeJMhEOI7CPxlR0qu2S1omal6_lKf
 /ip4/65.109.226.1/tcp/13000/p2p/16Uiu2HAmPjJZj7gQEtvkiWxevMkE2JDbDZpYVRZKnZ19PELcVJUX
 ```
 
-- Checkpoint URL
+- Checkpoint URL (verify the [genesis validators root](#genesis-information) before syncing)
 
 ```
 https://checkpointz.fusionist.io/
