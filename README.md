@@ -4,7 +4,7 @@ This repository is primarily a resource for developers.
 
 ## Genesis information
 
-The proposed beacon genesis is December 2, 2026 at 06:00 UTC (14:00 Hong Kong time). The new `genesis.ssz` is anchored at execution block 7,155,515. The recovery fork activates at 7,155,516. This upgrade requires no changes to `genesis.json`. See the [candidate checksums](./CHANGELOG.md).
+The beacon chain genesis is scheduled for December 2, 2026 at 06:00 UTC (14:00 Hong Kong time). The new `genesis.ssz` is anchored at execution block 7,155,515. The recovery fork activates at 7,155,516. This upgrade requires no changes to `genesis.json`. See the [file checksums](./CHANGELOG.md).
 
 ```yaml
 genesis_time: 1796191200

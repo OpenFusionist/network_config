@@ -3,9 +3,9 @@
 All notable changes to this project will be documented in this file.
 
 
-## 2026-11-27 — Mainnet recovery candidate
+## 2026-11-30 — Mainnet recovery hard fork
 
-The proposed beacon genesis is 2026-12-02 06:00 UTC (Unix 1796191200). Chain ID 648 retains execution history through block 7,155,515 (`0x5f44432f34ad074de48e76784c2ac0735139440682d7eda850d1e98df63734d3`). The recovery Geth activates at block 7,155,516.
+The confirmed beacon genesis time is 2026-12-02 06:00 UTC (Unix 1796191200). Chain ID 648 retains execution history through block 7,155,515 (`0x5f44432f34ad074de48e76784c2ac0735139440682d7eda850d1e98df63734d3`). The recovery Geth activates at block 7,155,516.
 
 All 515 validators are active at genesis. The genesis fork version is `0xef264800` and Electra is active at slot zero with version `0xef264805`.
 
